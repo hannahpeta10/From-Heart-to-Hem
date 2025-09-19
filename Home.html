@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>From Heart to Hem</title>
+  <style>
+    /* Gradient background */
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    font-family: "Lucida Handwriting";
+      background: linear-gradient(to right, #FF69B4, #E39FF6);
+    }
+
+    /* Nav bar */
+    ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #FF69B4;
+    }
+
+    li {
+      float: left;
+      border-right: 1px solid white;
+      border-left: 1px solid white;
+    }
+
+    li:last-child {
+      border-right: none;
+    }
+
+    li a, .dropbtn {
+      display: inline-block;
+      color: white;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+    }
+
+    li a:hover, .dropdown:hover .dropbtn {
+      background-color: pink;
+    }
+
+    .active {
+      background-color: #E39FF6;
+    }
+
+    li.dropdown {
+      display: inline-block;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #E39FF6;
+      min-width: 160px;
+      box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+      z-index: 1;
+    }
+
+    .dropdown-content a {
+      color: black;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+      text-align: left;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #FFB6E5;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Page content */
+    .container {
+      padding: 20px;
+      color: white;
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 50px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    /* Boxes for images/text */
+    .box {
+      background-color: rgba(255, 255, 255, 0.2);
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .box img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Nav bar -->
+  <ul>
+    <li><a href="#" class="active">Home</a></li>
+    <li><a href="About.html">About</a></li>
+    <li class="dropdown">
+      <a href="Products.html" class="dropbtn">Products</a>
+      <div class="dropdown-content">
+        <a href="shirts.html">Shirts</a>
+        <a href="hoodies.html">Hoodies</a>
+        <a href="pants.html">Pants</a>
+        <a href="shorts.html">Shorts</a>
+      </div>
+    </li>
+    <li class="dropdown">
+      <a href="Advice.html" class="dropbtn">Advice</a>
+      <div class="dropdown-content">
+        <a href="school.html">School</a>
+        <a href="periods.html">Periods</a>
+        <a href="Romance.html">Romance</a>
+        <a href="friends.html">Friends</a>
+        <a href="enemies.html">Enemies</a>
+        <a href="skincare.html">Skincare</a>
+        <a href="hygiene.html">Hygiene</a>
+        <a href="parents.html">Parents</a>
+      </div>
+    </li>
+    <li style="float:right"><a href="Sign%20Up.html">Sign Up</a></li>
+    <li style="float:right"><a href="Search.html">Search</a></li>
+  </ul>
+
+  <div class="container">
+    <h1>From Heart to Hem</h1>
+    
+      <img src="https://student.goodshepherd.nt.edu.au/seqta/student/files/stream?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKemRXSWlPaUl6T1Rneklpd2laWGh3SWpveE56VTNOVFUxTmpnNUxDSjBJam9pYzNSMVpHVnVkQ0lzSW1acGJHVmZiV2x0WlNJNkltbHRZV2RsTDNCdVp5SXNJbVpwYkdWZmRYVnBaQ0k2SW1ZeE1XSmlNelUzTFRCbU16VXROR0ZrWlMxaVpUSTFMV00wTXpCak1qQXdNemd3TkNJc0ltWnBiR1ZmYm1GdFpTSTZJbE5qY21WbGJuTm9iM1FnTWpBeU5TMHdPQzB5T0NBeE1EVTBNVGN1Y0c1bklpd2labWxzWlY5cFpDSTZOakl6TVRNeWZRLmhyRmx6alhsSGVFSGtjcjVQRTItaFRtb1I1bm5jWkw4NGpYS29fLWJ5S3M=" width="175">
+      <img src="https://student.goodshepherd.nt.edu.au/seqta/student/files/stream?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKemRXSWlPaUl6T1Rneklpd2laWGh3SWpveE56VTNOVFUxTmpnNUxDSjBJam9pYzNSMVpHVnVkQ0lzSW1acGJHVmZiV2x0WlNJNkltbHRZV2RsTDNCdVp5SXNJbVpwYkdWZmRYVnBaQ0k2SW1ZeE1XSmlNelUzTFRCbU16VXROR0ZrWlMxaVpUSTFMV00wTXpCak1qQXdNemd3TkNJc0ltWnBiR1ZmYm1GdFpTSTZJbE5qY21WbGJuTm9iM1FnTWpBeU5TMHdPQzB5T0NBeE1EVTBNVGN1Y0c1bklpd2labWxzWlY5cFpDSTZOakl6TVRNeWZRLmhyRmx6alhsSGVFSGtjcjVQRTItaFRtb1I1bm5jWkw4NGpYS29fLWJ5S3M=" width="175">
+      <img src="https://student.goodshepherd.nt.edu.au/seqta/student/files/stream?jwt=ZXlKaGJHY2lPaUpJVXpJMU5pSjkuZXlKemRXSWlPaUl6T1Rneklpd2laWGh3SWpveE56VTNOVFUxTmpnNUxDSjBJam9pYzNSMVpHVnVkQ0lzSW1acGJHVmZiV2x0WlNJNkltbHRZV2RsTDNCdVp5SXNJbVpwYkdWZmRYVnBaQ0k2SW1ZeE1XSmlNelUzTFRCbU16VXROR0ZrWlMxaVpUSTFMV00wTXpCak1qQXdNemd3TkNJc0ltWnBiR1ZmYm1GdFpTSTZJbE5qY21WbGJuTm9iM1FnTWpBeU5TMHdPQzB5T0NBeE1EVTBNVGN1Y0c1bklpd2labWxzWlY5cFpDSTZOakl6TVRNeWZRLmhyRmx6alhsSGVFSGtjcjVQRTItaFRtb1I1bm5jWkw4NGpYS29fLWJ5S3M=" width="175">
+
+
+    <div class="box">
+      <p>From Heart to Hem is a fun and empowering space for girls aged 825. We share advice for growing up with confidence and style, alongside clothing designed with uplifting quotes to inspire you every day  from our hearts to your hem.</p>
+    </div>
+
+    <div class="box">
+      <p>Each piece is designed in-house with empowering quotes chosen to inspire girls and young women, then produced using quality materials and printing methods that ensure comfort, durability, and lasting colour. 
+We chose this process to create clothing that is not only stylish but also meaningful  offering confidence, positivity, and support from the heart to the hem.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
